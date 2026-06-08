@@ -1,0 +1,6 @@
+{
+  "name": "Brew Heaven Cafe Handwara",
+  "description": "Modern premium website for Brew Heaven Cafe Handwara, featuring a full digital menu, custom WhatsApp order system, specials, and local info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
